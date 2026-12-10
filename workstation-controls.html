@@ -1,0 +1,38 @@
+<style>
+header h1,header #lead,header #cta{overflow-wrap:anywhere;max-width:100%}
+#work-form fieldset{min-width:0;border:1px solid #bdd8d4;border-radius:.6rem;margin:.8rem 0;padding:.8rem}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.6rem 1rem}
+#work-form label{display:block;font-weight:650}
+#work-form input,#work-form select{display:block;width:100%;font:inherit;margin-top:.15rem;padding:.4rem;border:1px solid #648883;border-radius:.25rem;color:#173940}
+#work-form input:focus-visible,#work-form select:focus-visible{outline:3px solid #e78236}
+#work-error{color:#802014;font-weight:700}
+#work-error:empty{display:none}
+#work-result{font-weight:700;display:block;margin:.8rem 0;overflow-wrap:anywhere}
+</style>
+<section aria-labelledby="work-title"><h2 id="work-title">Build a fictional A/B scenario</h2>
+<p>Author two copy variants, declare the rates and sample goal, then enter fictional assigned and converted totals. Apply to update the creative preview above and export a reproducible JSON scenario. Preview clicks never change the counts. Do not enter customer information.</p>
+<form id="work-form" novalidate>
+<div class="work-grid">
+<fieldset><legend>Variant A copy</legend>
+<label>Headline <input id="work-head-a" maxlength="100" value="Plan your week in one place"></label>
+<label>Lead <input id="work-lead-a" maxlength="220" value="Organize your priorities and keep the week in view."></label>
+<label>Call to action <input id="work-cta-a" maxlength="55" value="Try the sample"></label></fieldset>
+<fieldset><legend>Variant B copy</legend>
+<label>Headline <input id="work-head-b" maxlength="100" value="Know what to do next, every morning"></label>
+<label>Lead <input id="work-lead-b" maxlength="220" value="Open a ready-to-use weekly plan with three clear next steps."></label>
+<label>Call to action <input id="work-cta-b" maxlength="55" value="See my sample plan"></label></fieldset></div>
+<fieldset><legend>Fixed comparison plan</legend>
+<p>Primary metric is absolute B minus A; count every assigned unit. Two-sided alpha 5%, equal allocation assumption, approximate planning formula.</p>
+<div class="work-grid">
+<label>Assumed A conversion (%) <input type="number" id="work-base" min=".5" max="99.5" step=".1" value="10"></label>
+<label>Target B conversion (%) <input type="number" id="work-target" min=".5" max="99.5" step=".1" value="13.5"></label>
+<label>Planning power <select id="work-power"><option value="80">80%</option><option value="90">90%</option></select></label></div></fieldset>
+<fieldset><legend>Fictional observed counts</legend><div class="work-grid">
+<label>A assigned <input type="number" id="work-na" min="1" max="1000000" value="1319"></label>
+<label>A converted <input type="number" id="work-xa" min="0" max="1000000" value="132"></label>
+<label>B assigned <input type="number" id="work-nb" min="1" max="1000000" value="1281"></label>
+<label>B converted <input type="number" id="work-xb" min="0" max="1000000" value="186"></label></div></fieldset>
+<p id="work-error" tabindex="-1" role="alert"></p>
+<p><button class="primary" type="submit">Apply and compare</button> <button type="button" id="work-download" disabled>Download scenario JSON</button></p>
+<output id="work-result" aria-live="polite"></output></form>
+<p class="note">The approximate Newcombe/Wilson interval describes these authored counts only. This builder does not verify assignment, event integrity, sample-ratio mismatch, randomization, or stopping rules. A nonzero interval cannot override a below-plan sample. The lower report retains the original separate synthetic experiment.</p></section>
