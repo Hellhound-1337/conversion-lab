@@ -10,9 +10,7 @@ Use a known-truth A/B/n rehearsal to see how a shared control and multiple compa
 
 **Reproduce.** With Python 3.12 and a browser, run `python3.12 -B forge_workbench.py --port 0` from the repository root. Open the loopback address at `/rehearsal` and use the bundled fixed-look rehearsal. In the workbench, freeze a plan, load the fictional counts, and compare the −5.00-point case's signed result with its decision status. Stop with Ctrl+C. No live campaign or provider connection is needed.
 
-## Visual evidence
-
-No screenshot is bundled with this review snapshot. The professional case study retains the existing labeled visual evidence.
+## Case study
 
 [Professional case study](https://app.notion.com/p/43298b9d180981e7ad16c5354eaaa033)
 
