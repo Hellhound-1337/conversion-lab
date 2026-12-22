@@ -1,6 +1,6 @@
 # Conversion Lab
 
-Use a known-truth A/B/n rehearsal to see how a shared control and multiple comparisons affect the decision.
+How many comparisons can one shared control support? A known-truth A/B/n rehearsal shows how the experimental design and multiple comparisons affect a conversion decision.
 
 ## What the shared control does to the error budget
 
@@ -12,10 +12,10 @@ Use a known-truth A/B/n rehearsal to see how a shared control and multiple compa
 
 ## Case study
 
-[Professional case study](https://app.notion.com/p/43298b9d180981e7ad16c5354eaaa033)
+[Portfolio case index](https://app.notion.com/p/43d98b9d1809817ba545c5c5d28013b0)
 
 ## Sources and redistribution
 
-Private review snapshot; no public distribution license is granted here.
+Portfolio demonstration. Copyright remains with the author; no public reuse license has been granted. See source notices for third-party data.
 
 Included references: [METHODS_AND_SOURCES.md](METHODS_AND_SOURCES.md).
